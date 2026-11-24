@@ -7,6 +7,7 @@
   librsvg,
   gtk4,
   gtk4-layer-shell,
+  aws-lc,
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "dwsh";
@@ -15,10 +16,11 @@ rustPlatform.buildRustPackage (finalAttrs: {
   src = fetchFromCodeberg {
     owner = "ckgxrg";
     repo = "dwsh";
-    tag = "v${finalAttrs.version}";
-    hash = "sha256-NM1ja57g3QX+ONBzP5udkFePyyDq8xeBcvVqEzZLt0Y=";
+    # tag = "v${finalAttrs.version}";
+    rev = "main";
+    hash = "sha256-+Z0gIpwtc8M11zXzDdXahG5Vl44rfLOBFJn+bLW6re0=";
   };
-  cargoHash = "sha256-jf2t5j892vF7Fkrvw2KyfF5RphhJndixb0twMnR9Vzk=";
+  cargoHash = "sha256-knJOnMQQgdZN7NqpkkzL8L8FchFo5OoyH1Ikhq46NL4=";
 
   nativeBuildInputs = [
     pkg-config
@@ -29,6 +31,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     librsvg
     gtk4
     gtk4-layer-shell
+    aws-lc
   ];
 
   meta = {
