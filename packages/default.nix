@@ -20,6 +20,7 @@ with pkgs; {
   agu-display = callPackage ./fonts/agu-display.nix { };
   lxgw-marker-gothic = callPackage ./fonts/lxgw-marker-gothic.nix { };
   offside = callPackage ./fonts/offside.nix { };
+  metropolitan-line = callPackage ./fonts/metropolitan-line.nix { };
 
   # Misc
   deltapatcher = callPackage ./deltapatcher.nix { };
