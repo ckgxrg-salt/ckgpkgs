@@ -13,15 +13,15 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "dwsh";
-  version = "0.0.3";
+  version = "0.0.4";
 
   src = fetchFromCodeberg {
     owner = "ckgxrg";
     repo = "dwsh";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-a2AiACd4nd2n55UGRHeQrBxdxHi+PC+24fovU4hcO2c=";
+    hash = "sha256-XyZDmAt14sEoVnoYXQTLUySAxfKbzPhKPkjWDP0PPmo=";
   };
-  cargoHash = "sha256-knJOnMQQgdZN7NqpkkzL8L8FchFo5OoyH1Ikhq46NL4=";
+  cargoHash = "sha256-NzUfC6e5g6MypHdZLyjh4rVJCQmWjKnoA7bJD0hsUBY=";
 
   nativeBuildInputs = [
     pkg-config
